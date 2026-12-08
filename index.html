@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy Bakery | Freshly Baked Happiness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">GALAXY <span>BAKERY.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#products" class="nav-button">
+            Order Now <span>→</span>
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">FRESHLY BAKED • MADE WITH LOVE</p>
+
+            <h1>A Little Taste<br>Of <span>Happiness.</span></h1>
+
+            <p class="hero-description">
+                Discover delicious cakes, pastries and bakery
+                treats made fresh for every special moment.
+                Order your favourites from the comfort of your home.
+            </p>
+
+            <a href="#products" class="primary-button">
+                Explore Our Bakery →
+            </a>
+
+            <p class="hero-note">Freshness you can taste. Happiness you can share.</p>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1000"
+                alt="Delicious chocolate cake">
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div>
+            <span>🥐</span>
+            <h3>Freshly Baked</h3>
+            <p>Fresh bakery treats every day.</p>
+        </div>
+
+        <div>
+            <span>❤️</span>
+            <h3>Made With Love</h3>
+            <p>Quality ingredients and care.</p>
+        </div>
+
+        <div>
+            <span>🚚</span>
+            <h3>Local Delivery</h3>
+            <p>Order from your nearby location.</p>
+        </div>
+
+        <div>
+            <span>💬</span>
+            <h3>Easy Ordering</h3>
+            <p>Order directly through WhatsApp.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900"
+                alt="Fresh bakery bread">
+        </div>
+
+        <div class="about-content">
+            <p class="tagline">OUR STORY</p>
+            <h2>Welcome To <span>Galaxy Bakery</span></h2>
+
+            <p>
+                At Galaxy Bakery, we believe every celebration
+                deserves something sweet. From delicious cakes
+                to freshly baked pastries, we bring happiness
+                to your everyday moments.
+            </p>
+
+            <p>
+                Our goal is to make ordering your favourite
+                bakery products simple, convenient and enjoyable.
+            </p>
+
+            <a href="#products" class="primary-button">
+                Discover Our Products →
+            </a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products section-padding" id="products">
+        <div class="section-heading">
+            <p class="tagline">OUR DELICIOUS COLLECTION</p>
+            <h2>Explore Our <span>Products</span></h2>
+            <p>Choose your favourite treats and order online.</p>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be added by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Shopping Cart -->
+    <section class="cart-section section-padding" id="cart">
+        <div class="section-heading">
+            <p class="tagline">YOUR SELECTION</p>
+            <h2>Your Shopping <span>Cart</span></h2>
+        </div>
+
+        <div class="cart-container">
+            <div id="cartItems">
+                <p class="empty-cart">Your cart is empty. Add some delicious treats!</p>
+            </div>
+
+            <div class="cart-total">
+                <h3>Total Amount: <span id="cartTotal">₹0</span></h3>
+            </div>
+
+            <form id="orderForm">
+                <h3>Delivery Details</h3>
+
+                <input type="text" id="customerName"
+                    placeholder="Your Full Name" required>
+
+                <input type="tel" id="customerPhone"
+                    placeholder="Your Mobile Number"
+                    pattern="[0-9]{10}" maxlength="10" required>
+
+                <textarea id="customerAddress"
+                    placeholder="Your Complete Delivery Address"
+                    required></textarea>
+
+                <textarea id="orderNote"
+                    placeholder="Any special instructions? (Optional)"></textarea>
+
+                <button type="submit" class="whatsapp-button">
+                    Order On WhatsApp →
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="section-heading">
+            <p class="tagline">GET IN TOUCH</p>
+            <h2>Contact <span>Galaxy Bakery</span></h2>
+            <p>Have a question? We are happy to help!</p>
+        </div>
+
+        <div class="contact-details">
+            <div>
+                <span>📍</span>
+                <h3>Our Location</h3>
+                <p>Shop No 3, Varachha Main Rd, Rupali Society, Dharam Nagar, Surat, Gujarat 395008</p>
+            </div>
+
+            <div>
+                <span>📞</span>
+                <h3>Call Us</h3>
+                <p>7046723174</p>
+            </div>
+
+            <div>
+                <span>🕒</span>
+                <h3>Opening Hours</h3>
+                <p>9 to 11</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo footer-logo">
+            GALAXY <span>BAKERY.</span>
+        </a>
+
+        <p>Freshly baked happiness, delivered to your doorstep.</p>
+        <p class="copyright">© 2026 Galaxy Bakery. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
